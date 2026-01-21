@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5efe6;
+    color: #4e342e;
+  }
+  
+  /* 🌸 Начальный экран */
+  #intro {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .intro-bg {
+    position: absolute;
+    inset: 0;
+    background: url("foto1.png") center/cover;
+    opacity: 0.25;
+}
+  
+  .intro-content {
+    position: relative;
+    text-align: center;
+    background: rgba(245,239,230,0.85);
+    padding: 30px;
+    border-radius: 20px;
+  }
+  
+  #startBtn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #8d6e63;
+    color: white;
+    font-size: 16px;
+  }
+  
+  /* 🌸 Основной контент */
+  #mainContent {
+    display: none;
+    text-align: center;
+    padding: 30px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+  
+  .subtitle {
+    margin-bottom: 30px;
+  }
+  
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+  }
+  
+  .card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 10px;
+    cursor: pointer;
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .backBtn {
+    margin-top: 40px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #6d4c41;
+    color: white;
+  }
+  
+  /* 🌸 Детали */
+  #detail {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #f5efe6;
+    padding: 20px;
+    border-radius: 20px;
+  }
+  
+  /* 🌸 Всплывающий текст */
+  #toast {
+    display: none;
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #8d6e63;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+  }
+
+  .click-text {
+    font-size: 14px;
+    color: #6d4c41;
+    margin-top: 8px;
+    opacity: 0.8;
+  }
+  

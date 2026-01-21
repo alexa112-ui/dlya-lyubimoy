@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Для моей любимой Бобе</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- 🌸 Начальный экран -->
+<div id="intro">
+  <div class="intro-bg"></div>
+
+  <div class="intro-content">
+    <h1>Для моей любимой и единственной🤍</h1>
+    <p class="intro-text">
+      Я люблю тебя - навечно.<br>
+      Ты самое светлое, что есть в моей жизни.
+    </p>
+
+    <button id="startBtn">
+      Я восхищаюсь тобой ✨
+      <p class="click-text">Нажми на меня</p>
+    </button>
+  </div>
+</div>
+
+<!-- 🌸 Основная страница -->
+<main id="mainContent">
+
+  <h1 class="title">Вот почему я люблю тебя</h1>
+  <p class="subtitle">Ты навсегда останешься частичкой меня</p>
+
+  <!-- 💌 Блоки -->
+  <div class="cards">
+
+    <div class="card" onclick="openDetail(1)">
+        <img src="foto2.png">
+    <p class="click-text">Нажми на меня</p>
+    <p>Твоя улыбка</p>
+    </div>
+
+    <div class="card" onclick="openDetail(2)">
+        <img src="foto3.png">
+        <p class="click-text">Нажми на меня</p>      
+        <p>Твоя доброта</p>
+    </div>
+
+    <div class="card" onclick="openDetail(3)">
+        <img src="foto4.png">
+        <p class="click-text">Нажми на меня</p>
+              <p>Твоя душа</p>
+    </div>
+
+    <div class="card" onclick="openDetail(4)">
+        <img src="foto5.png">
+        <p class="click-text">Нажми на меня</p>
+              <p>Ты - целый мир</p>
+    </div>
+
+  </div>
+
+  <!-- 🔙 Кнопка назад -->
+  <button class="backBtn" onclick="goToStart()">Вернуться в начало</button>
+
+</main>
+
+<!-- 🌸 Детальный блок -->
+<div id="detail">
+  <p id="detailText"></p>
+  <button onclick="showReminder()">Напоминание (нажми)</button>
+</div>
+
+<!-- 💬 Всплывающий текст -->
+<div id="toast">Ты самая восхитительная ✨</div>
+
+<script src="app.js"></script>
+</body>
+</html>
